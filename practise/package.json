@@ -3,9 +3,10 @@
   "productName": "verdieping-software-1-leerjaar-2-electron.js",
   "version": "1.0.0",
   "description": "My Electron application description",
-  "main": ".vite/build/main.js",
+  "main": "main.js",
+
   "scripts": {
-    "start": "electron-forge start",
+    "start": "electron .",
     "package": "electron-forge package",
     "make": "electron-forge make",
     "publish": "electron-forge publish",
@@ -27,7 +28,7 @@
     "@electron-forge/plugin-fuses": "^7.9.0",
     "@electron-forge/plugin-vite": "^7.9.0",
     "@electron/fuses": "^1.8.0",
-    "electron": "38.1.2",
+    "electron": "^38.1.2",
     "vite": "^5.4.20"
   },
   "dependencies": {
